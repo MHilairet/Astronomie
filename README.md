@@ -27,3 +27,7 @@ Le système est en cours de développement / The system is under development. Co
 
 
 # Module WiFi pour monture iOptron GEM45G / DIY StarFi WiFi Adapter for iOptron GEM45G
+> Ce projet consiste en la réalisation d'une carte électronique compacte basée sur un module Wemos D1 Mini R2 (ESP8266), alimenté à partir d'une tension continue d'environ 12 V fournie par la monture, via un convertisseur DC/DC 12 V vers 5 V afin de piloter la monture ioptron GEM45G en WiFi et/ou en USB. Les deux interfaces peuvent ainsi être utilisées simultanément pour piloter la monture.
+
+> This project involves the design and construction of a compact electronic board based on a Wemos D1 Mini R2 (ESP8266) module, powered by an approximately 12 V DC supply provided by the mount through a 12 V to 5 V DC/DC converter to control an ioptron GEM45G mount with WiFi and/or USB. Both interfaces can be used simultaneously to control the mount.
+
