@@ -24,3 +24,6 @@
 manual polar‑alignment with an Windows executable file from AVALON.
 
 Le système est en cours de développement / The system is under development. Coming soon stay tuned.
+
+
+# Module WiFi pour monture iOptron GEM45G / DIY StarFi WiFi Adapter for iOptron GEM45G
